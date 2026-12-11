@@ -1,28 +1,36 @@
-JAVA LAB PLAN - ECLIPSE FILES
+# JAVA LAB CODING QUESTIONS
 
-This folder contains 20 separate Java programs. Each program has its own main method.
+## About This Repository
 
-HOW TO USE IN ECLIPSE
-1. Create a Java Project named JavaLabPlan.
-2. Under src, create a package named JavaLabPlan.
-3. Copy p1.java to p20.java into that package.
-4. Open any file and choose Run As > Java Application.
+This repository contains Java programs and coding solutions developed as part of the Java Programming Lab coursework.
 
-DATABASE PROGRAMS (p10 TO p16)
-These programs use MySQL. Before running them:
-1. Install MySQL and MySQL Connector/J.
-2. Create the database:
-   CREATE DATABASE javalab;
-3. Add the Connector/J JAR to the Eclipse project's Build Path.
-4. In p10.java to p16.java, replace USER and PASSWORD with your MySQL login.
-5. Run p10 first. It creates the Student table.
+The purpose of this repository is to maintain all lab programs in an organized manner and demonstrate the practical implementation of Java programming concepts.
 
-Lab 16 also needs an Account table:
-   CREATE TABLE Account (id INT PRIMARY KEY, balance DOUBLE);
-   INSERT INTO Account VALUES (1, 5000), (2, 3000);
+## Contents
 
-FILE HANDLING PROGRAM (p20)
-Run p20 from Eclipse. It creates students.csv with sample data if the file is missing.
-It updates one student's marks and saves the result in updated_students.csv.
+- Java Lab Practical Programs
+- Basic Java Programming Concepts
+- Problem-Solving Programs
+- Logic-Based Coding Questions
+- Practical Implementations of Java Concepts
 
-The code uses the package name JavaLabPlan and is compatible with Java 8 or later.
+## Technologies Used
+
+- **Programming Language:** Java
+- **IDE:** Eclipse
+- **Version Control:** Git and GitHub
+
+## How to Run
+
+1. Clone the repository using Git.
+2. Open the project in Eclipse or VS Code.
+3. Navigate to the required Java source file.
+4. Compile and run the program.
+
+## Objective
+
+The objective of this repository is to develop programming skills, improve logical thinking, and gain practical knowledge of Java through regular coding practice.
+
+---
+
+**Submitted as part of Java Programming Lab coursework.**
